@@ -44,6 +44,7 @@ selector for the mixed PDF. The sample documents are fictional.
 | Invoice | Embedded text, Invoice, total INR 1250 |
 | Receipt scan | English OCR, Receipt, total INR 250 |
 | Resume | Embedded text, Resume |
+| Certificate scan | English OCR, Certificate, fictional no-objection certificate |
 | Mixed PDF | Page 1 Invoice, page 2 scanned delivery note, Unknown |
 
 Choose Upload a file to try your own local copy. Results are tied to the
@@ -71,7 +72,7 @@ supported by Streamlit's test API, file upload.
 - ocr.py corrects EXIF orientation and uses grayscale, auto-contrast and local
   English Tesseract. Timeout is 30 seconds per scanned page. OCR can misread
   handwriting, complex layouts and noisy scans.
-- classify.py fits a TF-IDF vectorizer on 24 small synthetic snippets in
+- classify.py fits a TF-IDF vectorizer on 32 small synthetic snippets in
   examples.csv. It compares each page with the three closest examples per class
   using mean cosine similarity. It returns Unknown for sparse input, a top
   score under 0.23 or a lead under 0.07. These thresholds are heuristic.

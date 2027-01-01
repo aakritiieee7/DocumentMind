@@ -12,6 +12,7 @@ SAMPLES = Path(__file__).resolve().parents[1] / "samples"
 class PipelineTests(TestCase):
     def test_samples(self):
         for name, expected in [
+            ("certificate.png", ["Certificate"]),
             ("invoice.pdf", ["Invoice"]), ("receipt.png", ["Receipt"]),
             ("resume.pdf", ["Resume"]), ("mixed.pdf", ["Invoice", "Unknown"])
         ]:
