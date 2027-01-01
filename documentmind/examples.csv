@@ -1,0 +1,25 @@
+label,text
+Invoice,Invoice number bill to payment terms total due
+Invoice,Tax invoice date of issue subtotal gst grand total balance due
+Invoice,Invoice services quantity unit price amount due payment due date
+Invoice,Invoice number client details bank transfer payable within days
+Invoice,Billing address invoice no description rate outstanding balance
+Invoice,Commercial invoice supplier customer due date net amount
+Invoice,Invoice bill to total due please remit payment
+Invoice,Invoice for professional services line items tax amount payable
+Receipt,Receipt thank you for shopping payment received
+Receipt,Sales receipt paid by card transaction id change
+Receipt,Payment receipt amount paid total paid cash tendered
+Receipt,Receipt order subtotal tax total paid thank you
+Receipt,Purchase receipt cashier store terminal transaction number
+Receipt,Receipt payment successful card ending amount paid
+Receipt,Receipt cash sale items purchased total change returned
+Receipt,Receipt date order number payment method debit card paid
+Resume,Resume education skills work experience projects
+Resume,Curriculum vitae experience internships technical skills education
+Resume,Resume software engineer employment history skills certifications
+Resume,Professional summary work experience education achievements
+Resume,Resume contact information academic qualifications technical skills
+Resume,Education bachelor of technology projects internship python programming
+Resume,Profile skills languages experience university education awards
+Resume,Resume projects leadership software development skills education
