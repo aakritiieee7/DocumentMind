@@ -1,0 +1,60 @@
+name: DocumentMind tests
+
+on:
+  pull_request:
+    branches: [main]
+    paths: &project_paths
+      - 'DocumentMind/**'
+      - '.github/workflows/documentmind.yml'
+      - 'app.py'
+      - 'documentmind/**'
+      - 'requirements.txt'
+      - 'tests/**'
+      - 'samples/**'
+      - '.streamlit/**'
+      - 'run.sh'
+  push:
+    branches: [main]
+    paths: *project_paths
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: DocumentMind tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Locate DocumentMind
+        id: project
+        run: |
+          if [ -f DocumentMind/app.py ]; then
+            echo "dir=DocumentMind" >> "$GITHUB_OUTPUT"
+          elif [ -f app.py ] && [ -f documentmind/extract.py ]; then
+            echo "dir=." >> "$GITHUB_OUTPUT"
+          else
+            echo "DocumentMind source missing" >&2
+            exit 1
+          fi
+      - name: Install English OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng
+          tesseract --list-langs | grep -Fx eng
+      - name: Install Python dependencies
+        working-directory: ${{ steps.project.outputs.dir }}
+        run: python -m pip install -r requirements.txt
+      - name: Check launcher and run tests
+        working-directory: ${{ steps.project.outputs.dir }}
+        run: |
+          bash -n run.sh
+          test -f tests/test_pipeline.py
+          python -m unittest discover -s tests -v

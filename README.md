@@ -14,7 +14,7 @@ Python, Streamlit, PDFium, Pillow, Tesseract OCR and scikit-learn. The classifie
 
 ## Run locally
 
-Open the folder containing `app.py` in your terminal. In the shared repository, this will be `AI-ML-1/DocumentMind`.
+Open the `DocumentMind` folder containing `app.py` in your terminal. From the root of AI-ML-1, run `cd DocumentMind`.
 
 Use Python 3.11–3.13. For scans, install Tesseract with English language data. You can try the **Invoice** sample without OCR.
 

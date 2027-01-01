@@ -1,11 +1,11 @@
 # Contributing to DocumentMind
 
-DocumentMind is intended for the shared `gdg-oc-igdtuw/AI-ML-1` repository. Follow the organisation's SWOC rules and any instructions on your assigned issue.
+Follow the organisation's SWOC rules and any instructions on your assigned issue.
 
 ## Getting started
 
-1. Find a DocumentMind task in [AI-ML-1 issues](https://github.com/gdg-oc-igdtuw/AI-ML-1/issues). Explain your approach and wait for assignment. The ideas in `docs/ISSUES.md` are drafts.
-2. Once the project is available in AI-ML-1, fork that repository and clone your fork. Create a branch from the latest upstream `main`, for example `documentmind/123-deskew`.
+1. Find a DocumentMind task in [AI-ML-1 issues](https://github.com/gdg-oc-igdtuw/AI-ML-1/issues). Explain your approach and wait for assignment.
+2. Fork `gdg-oc-igdtuw/AI-ML-1` and clone your fork. Create a branch from the latest upstream `main`, for example `documentmind/123-deskew`.
 3. Open the `DocumentMind` folder and follow its README. Keep changes inside this folder unless the issue explicitly requires shared files.
 
 ## Testing
@@ -36,4 +36,4 @@ Open your PR against `gdg-oc-igdtuw/AI-ML-1` on `main`. Start the title with `Do
 - Before and after output or screenshot, if relevant
 - Limitations and new dependencies
 
-Push revisions to the same branch.
+Check the **DocumentMind tests** result in the PR. If a check fails, open its log, reproduce the failure locally and push the fix to the same branch.
