@@ -1,4 +1,6 @@
-# SWOC issue drafts
+# DocumentMind issue drafts for SWOC
+
+These are proposed tasks for [AI-ML-1 issues](https://github.com/gdg-oc-igdtuw/AI-ML-1/issues). The numbers below are for planning only. Use the assigned GitHub issue number in pull requests.
 
 Prefix each title with DocumentMind and add the documentmind label. Each task
 needs a reproducible example, tests and any relevant setup notes. These are
